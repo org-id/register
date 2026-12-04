@@ -1,11 +1,11 @@
 {
   "name": {
-    "en": "Transparenzregister EKRN, Germany",
-    "local": ""
+    "en": "EKRN, Transparency Register - Germany",
+    "local": "EKRN, Transparenzregister - Deutschland"
   },
   "url": "https://www.transparenzregister.de/hilfe-center",
   "description": {
-    "en": "The EKRN (einheitliche und kontinuierliche Rechtseinheitsnummer) is issued to legal entities which have to disclose their beneficial ownership under German law. This includes: legal entities under private law (e.g. GmbH, AG), registered partnerships (e.g. KG, GmbH & Co. KG), some associations, trusts and foundations.\n\nThe EKRN is issued by the Transparenzregister to identify a register extract. It links the register extracts for a particular legal entity to each other if there are multiple extracts for that legal entity; for example, if information about the beneficial owners is corrected. The EKRN always begins with \"DE\" and is supplemented by 12 digits.\n\nTo look up entity information, there is no public URL. Users much have 'legitimate interest' and an authorised account."
+    "en": "The EKRN (einheitliche und kontinuierliche Rechtseinheitsnummer or "unified and continuous legal entity number") is issued to legal entities which have to disclose their beneficial ownership under German law. This includes: legal entities under private law (e.g. GmbH, AG), registered partnerships (e.g. KG, GmbH & Co. KG), some associations, trusts and foundations.\n\nThe EKRN is issued by the Transparenzregister to identify a legal entity. The EKRN always begins with \"DE\" and is supplemented by 12 digits.\n\nTo look up entity information, there is no public URL. Users must have 'legitimate interest' and an authorised account."
   },
   "coverage": [
     "DE"
@@ -37,7 +37,7 @@
     ],
     "dataAccessDetails": "",
     "features": [],
-    "licenseStatus": "open_license",
+    "licenseStatus": "",
     "licenseDetails": ""
   },
   "meta": {
