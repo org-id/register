@@ -63,7 +63,7 @@
         "onlineAccessDetails": "Online search by GEMI number, tax number (ΑΦΜ), company name or distinctive title.",
         "publicDatabase": "https://publicity.businessportal.gr/",
         "availableOnline": true,
-        "guidanceOnLocatingIds": "Search for the organisation and copy the 12-digit number shown as \"Αριθμός ΓΕΜΗ\". Keep any leading zeros: the API defines the number as an integer, so pad it to 12 digits. The 9-digit ΑΦΜ is the tax number, not the GEMI number. Businesses must also show their GEMI number on their website and documents."
+        "guidanceOnLocatingIds": "Search for the organisation, open its page and copy the 12-digit number shown as \"GEMI Number\" (\"Αριθμός ΓΕΜΗ\" in Greek). The results list drops the leading zeros and the API defines the number as an integer, so pad those to 12 digits. The 9-digit ΑΦΜ is the tax number, not the GEMI number. Businesses must also show their GEMI number on their website and documents."
     },
     "subnationalCoverage": [],
     "listType": "primary"
