@@ -1,46 +1,70 @@
 {
     "links": {
-        "wikipedia": null,
-        "opencorporates": null
+        "wikipedia": "",
+        "opencorporates": ""
     },
-    "sector": null,
-    "url": "http://www.businessportal.gr/english/index.html",
+    "sector": [],
+    "url": "https://www.businessportal.gr/",
     "name": {
-        "en": "General Electronic Commercial Registry",
-        "local": ""
+        "en": "General Commercial Registry (GEMI)",
+        "local": "Γενικό Εμπορικό Μητρώο (Γ.Ε.ΜΗ.)"
     },
     "coverage": [
         "GR"
     ],
     "code": "GR-CR",
-    "formerPrefixes": null,
-    "confirmed": null,
+    "formerPrefixes": [],
+    "confirmed": false,
     "data": {
-        "features": null,
-        "dataAccessDetails": null,
-        "licenseDetails": null,
-        "licenseStatus": "closed_license",
-        "availability": null
+        "features": [
+            "directors_trustees_governors",
+            "legal_representatives",
+            "registered_address",
+            "post_code_zip_code",
+            "akas",
+            "website",
+            "e-mail_address",
+            "activities_sector_code",
+            "objectives_purpose",
+            "date_of_registration",
+            "registration_number",
+            "tax_id_number",
+            "status"
+        ],
+        "dataAccessDetails": "JSON API with search and full company records. A key is issued after GEMI accepts an access request: https://opendata.businessportal.gr/register/",
+        "licenseDetails": "ODC-BY 1.0: https://opendata.businessportal.gr/license/",
+        "licenseStatus": "open_license",
+        "availability": [
+            "api",
+            "json"
+        ]
     },
-    "deprecated": null,
+    "deprecated": false,
     "structure": [
-        "company"
+        "company",
+        "company/limited_company",
+        "company/listed_company",
+        "company/partnership",
+        "company/sole_trader"
     ],
     "description": {
-        "en": "This entry was imported from the Open Corporates Jurisdiction List."
+        "en": "The General Commercial Registry (GEMI) is the official register of businesses in Greece. It has operated since 4 April 2011 and is now governed by Law 4919/2022. Registration is compulsory for companies, partnerships, cooperatives, civil law companies with an economic purpose, consortia, sole traders and the Greek branches of foreign companies. [1]\n\nEach registered entity receives a 12-digit GEMI number. The first seven digits are a serial number, the next two identify the responsible local GEMI office and the rest relate to branches. The number is unique and stays the same if the entity changes legal form, or is struck off and registered again. [2]\n\n[1] https://e-justice.europa.eu/topics/registers-business-insolvency-land/business-registers-eu-countries/el_en\n[2] Law 4919/2022, Article 22 (in Greek)"
     },
     "meta": {
-        "lastUpdated": "2016-09-07",
-        "source": null
+        "lastUpdated": "2026-12-24",
+        "source": "Official records"
     },
     "access": {
-        "languages": null,
-        "exampleIdentifiers": null,
-        "onlineAccessDetails": null,
-        "publicDatabase": null,
-        "availableOnline": false,
-        "guidanceOnLocatingIds": null
+        "languages": [
+            "el",
+            "en"
+        ],
+        "exampleIdentifiers": "000267201000, 000757001000, 001521501000",
+        "onlineAccessDetails": "Online search by GEMI number, tax number (ΑΦΜ), company name or distinctive title.",
+        "publicDatabase": "https://publicity.businessportal.gr/",
+        "availableOnline": true,
+        "guidanceOnLocatingIds": "Search for the organisation, open its page and copy the 12-digit number shown as \"GEMI Number\" (\"Αριθμός ΓΕΜΗ\" in Greek). The results list drops the leading zeros and the API defines the number as an integer, so pad those to 12 digits. The 9-digit ΑΦΜ is the tax number, not the GEMI number. Businesses must also show their GEMI number on their website and documents."
     },
-    "subnationalCoverage": null,
-    "listType": null
+    "subnationalCoverage": [],
+    "listType": "primary"
 }
